@@ -18,7 +18,7 @@
 | 工具 | 最新版 | 下载 | 发布页 |
 |---|---|---|---|
 | FileAttrTool v1.3.0 | fileattr-v1.3.0 | [FileAttrTool_v1.3.0_multilang.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v1.3.0/FileAttrTool_v1.3.0_multilang.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
-| FileAttrTool v2.2.0 | fileattr-v2.2.0 | [FileAttrTool_v2.2.0.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v2.2.0/FileAttrTool_v2.2.0.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
+| FileAttrTool v2 PyQt5 | v2.0.0 多语言增强版 | [FileAttrTool_v2_v2.0.0_multilang.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v2-pyqt-v2.0.0/FileAttrTool_v2_v2.0.0_multilang.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
 
 > 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
 
