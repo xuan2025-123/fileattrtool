@@ -2,6 +2,26 @@
 
 用于查看和管理文件属性的 Windows 桌面工具，提供两个版本。
 
+## 最新版下载（按编程语言分类）
+
+下表为本仓库各产品的最新版下载直链。每个发布页都保留了历史版本，点击「发布页」可下载旧版。
+
+### C++（原生 Win32）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| FileAttrTool v1 C++ | fileattr-v1-cpp | [FileAttrTool_v1_cpp.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v1-cpp/FileAttrTool_v1_cpp.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
+| FileAttrTool v2 C++ | fileattr-v2-cpp | [FileAttrTool_v2_cpp.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v2-cpp/FileAttrTool_v2_cpp.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
+
+### Python（PyInstaller 单文件）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| FileAttrTool v1.3.0 | fileattr-v1.3.0 | [FileAttrTool_v1.3.0_multilang.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v1.3.0/FileAttrTool_v1.3.0_multilang.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
+| FileAttrTool v2.2.0 | fileattr-v2.2.0 | [FileAttrTool_v2.2.0.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v2.2.0/FileAttrTool_v2.2.0.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
+
+> 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
+
 ## 包含的版本
 
 | 文件 | 说明 |
