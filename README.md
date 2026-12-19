@@ -10,7 +10,7 @@
 
 | 工具 | 最新版 | 下载 | 发布页 |
 |---|---|---|---|
-| FileAttrTool v1 C++ | fileattr-v1-cpp | [FileAttrTool_v1_cpp.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v1-cpp/FileAttrTool_v1_cpp.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
+| FileAttrTool v1 C++ | v2.0.0 多语言增强版 | [FileAttrTool_v1_cpp_v2.0.0_multilang.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v1-cpp-v2.0.0/FileAttrTool_v1_cpp_v2.0.0_multilang.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
 | FileAttrTool v2 C++ | fileattr-v2-cpp | [FileAttrTool_v2_cpp.exe](https://github.com/xuanhhx/fileattrtool/releases/download/fileattr-v2-cpp/FileAttrTool_v2_cpp.exe) | [releases](https://github.com/xuanhhx/fileattrtool/releases) |
 
 ### Python（PyInstaller 单文件）
